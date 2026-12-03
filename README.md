@@ -15,5 +15,5 @@
    * **Code, Prompts & Raw Traces:** [Anurag2809/epistemic-curiosity](https://github.com/Anurag2809/epistemic-curiosity)
 
 2. **Training Small Language Models for Falsification: Zero-Shortcut Verification Traces, Execution Interference, and Adapter Gating** *(2026)*  
-   * **Manuscript (`PDF`):** [manuscript/main.pdf](https://github.com/Anurag2809/falsification-execution-tradeoff/blob/main/manuscript/main.pdf)  
+   * **Zenodo Preprint (`v1.0.0`):** [https://doi.org/10.5281/zenodo.24770846](https://doi.org/10.5281/zenodo.24770846) *(Master DOI: [10.5281/zenodo.24770845](https://doi.org/10.5281/zenodo.24770845))*  
    * **Code, Benchmarks & Raw Traces:** [Anurag2809/falsification-execution-tradeoff](https://github.com/Anurag2809/falsification-execution-tradeoff)
